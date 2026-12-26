@@ -45,5 +45,6 @@ I work across software development, enterprise systems and information security.
 
 ### Other work
 
+- **[Traffic incident analysis](https://github.com/NaserAlrayes/ai-traffic-incident-analysis)**: machine learning pipeline that predicts incident severity, groups traffic conditions and flags unusual traffic. *Python, scikit-learn*
 - **Fursan Al-Fajr registration platform** ([fursanalfajr.bh](https://fursanalfajr.bh)): moved a live community sign-up site from Supabase to Firebase, wrote Firestore security rules that block duplicate sign-ups, and added guardian sign-up for up to five children. *React, TypeScript, Firebase*
 - **Haraka, a social fitness app** (team of 5, Bahrain Polytechnic): 73-page design document covering 15 features, and a 44-screen interactive Figma prototype. *Figma*
